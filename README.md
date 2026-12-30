@@ -35,20 +35,21 @@ ext:      .md / .txt
 | **TechTrend** | B2B 技術週刊（NotebookLM → SaaS） | Next.js / Stripe | Spec ✅ |
 | **GoDine（搞定）/ SmartChoice** | AI 餐廳推薦（情境感知 + 個人化） | Next.js PWA / Google Maps API | Spec ✅ |
 | **FridgeManager** | 食材管理 + 到期提醒 + AI 食譜 | Next.js PWA / Web Push / Open Food Facts | Spec ✅ |
-| **Knoty** | 大學生人際關係圖譜 + 社交風險 AI | React Native / Supabase / D3.js | Spec ✅ |
+| **Knoty** | 大學生人際關係圖譜 + 社交風險 AI | Next.js / Supabase / D3.js（React Native 規劃中） | Sprint 0 技術驗證 |
 
 ---
 
 ## 開發優先序
 
+CardSense 已於 2026-09 封存，不列入排序。
+
 ```
-1️⃣ CardSense     — Live（5 銀行 + 首頁計算機），當前：既有資料品質提升 + 泛用回饋卡入榜
-2️⃣ RTA           — V1 → custom model + Agent SDK
-3️⃣ SEEDCRAFT     — LINE MVP 開發
-4️⃣ TechTrend     — 週刊生產 + 訂閱成長
-5️⃣ GoDine        — Spec → Sprint 1
-6️⃣ FridgeManager — Spec → Sprint 1（可與 GoDine 平行）
-7️⃣ Knoty         — Spec 完成，待排入開發
+1️⃣ RTA           — V1 → custom model + Agent SDK
+2️⃣ SEEDCRAFT     — LINE MVP 開發
+3️⃣ TechTrend     — 週刊生產 + 訂閱成長
+4️⃣ GoDine        — Spec → Sprint 1
+5️⃣ FridgeManager — Spec → Sprint 1（可與 GoDine 平行）
+6️⃣ Knoty         — Sprint 0 技術驗證進行中（Sprint 1 分支未合併）
 ```
 
 ---
@@ -63,11 +64,11 @@ ext:      .md / .txt
 
 ## 跨專案整合（高價值路徑）
 
+與 CardSense 的整合已隨封存停止。
+
 ```
-GoDine → CardSense          推薦餐廳 → 最優付款卡
 GoDine → RTA                推薦餐廳 → 評論信任度驗證
 FridgeManager → GoDine      食材快過期 → 今天煮什麼
-FridgeManager → CardSense   採購清單 → 超市最優卡
 SEEDCRAFT → RTA             補習班推薦 → 評論可信度
 ```
 
@@ -100,7 +101,7 @@ python -m http.server 5177
 | [techtrend](https://github.com/WaddleStudio/techtrend) | B2B 技術週刊 | spec-techtrend | |
 | [godine](https://github.com/WaddleStudio/godine) | AI 餐廳推薦（SmartChoice 縮小版） | spec-smartChoice | |
 | [fridgemanager](https://github.com/WaddleStudio/fridgemanager) | 食材管理 | spec-fridgemanager | |
-| [knoty](https://github.com/WaddleStudio/knoty) | 人際關係圖譜 | spec-knoty | |
+| [knoty](https://github.com/WaddleStudio/knoty) | 人際關係圖譜 | [Knoty-Spec](https://github.com/WaddleStudio/knoty/blob/main/docs/Knoty-Spec.md)（在該 repo） | Sprint 0 |
 | [rent-radar](https://github.com/WaddleStudio/rent-radar) | 591 租屋監控 Bot | spec-rent-radar | ✅ 運行中 |
 
 更新流程：**改 spec → commit to fleet-command → 對應 code repo 跟進實作**。
@@ -116,4 +117,4 @@ python -m http.server 5177
 
 ---
 
-*Maintained by [Waddle Studio](https://github.com/WaddleStudio) | Last updated: 2026-04-20*
+*Maintained by [Waddle Studio](https://github.com/WaddleStudio) | Last updated: 2026-12-30*
